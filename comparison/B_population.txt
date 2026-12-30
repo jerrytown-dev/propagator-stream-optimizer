@@ -1,0 +1,700 @@
+Instruction set [1mSSE4.2[0m detected
+Calculating recipe dag, this may take a few seconds...
+Step 0
+  color=0 phase=1 gli_lane=0
+  color=0 phase=0 gli_lane=0
+Step 1
+  color=0 phase=1 gli_lane=-2
+  color=0 phase=0 gli_lane=-2
+  color=1 phase=1 gli_lane=3
+  color=1 phase=0 gli_lane=3
+Step 2
+  color=1 phase=1 gli_lane=-9
+  color=1 phase=0 gli_lane=-9
+Step 3
+  color=0 phase=1 gli_lane=-6
+  color=0 phase=0 gli_lane=-6
+Step 4
+  color=1 phase=1 gli_lane=-1
+Step 5
+  color=1 phase=0 gli_lane=-19
+Step 6
+  color=0 phase=0 gli_lane=-38
+Step 7
+  color=0 phase=0 gli_lane=-26
+Step 8
+  color=1 phase=0 gli_lane=-35
+Step 9
+  color=0 phase=1 gli_lane=-38
+Step 10
+  color=1 phase=1 gli_lane=-39
+  color=1 phase=0 gli_lane=-39
+Step 11
+  color=1 phase=1 gli_lane=-29
+  color=1 phase=0 gli_lane=-29
+  color=1 phase=1 gli_lane=-33
+  color=1 phase=0 gli_lane=-33
+  color=0 phase=1 gli_lane=-30
+  color=0 phase=0 gli_lane=-30
+Step 12
+  color=0 phase=1 gli_lane=-34
+  color=0 phase=0 gli_lane=-34
+Step 13
+  color=1 phase=1 gli_lane=-25
+  color=1 phase=0 gli_lane=-25
+Step 14
+  color=1 phase=1 gli_lane=-39
+Step 15
+  color=1 phase=1 gli_lane=-25
+Step 16
+  color=1 phase=0 gli_lane=-49
+Step 17
+  color=0 phase=1 gli_lane=-44
+Step 18
+  color=1 phase=0 gli_lane=-59
+  color=1 phase=1 gli_lane=-59
+Step 19
+  color=1 phase=1 gli_lane=-75
+  color=1 phase=0 gli_lane=-75
+Step 20
+  color=1 phase=1 gli_lane=-65
+  color=1 phase=0 gli_lane=-65
+  color=1 phase=1 gli_lane=-69
+  color=1 phase=0 gli_lane=-69
+  color=0 phase=1 gli_lane=-66
+  color=0 phase=0 gli_lane=-66
+Step 21
+  color=0 phase=1 gli_lane=-70
+  color=0 phase=0 gli_lane=-70
+Step 22
+  color=1 phase=1 gli_lane=-61
+  color=1 phase=0 gli_lane=-61
+Step 23
+  color=1 phase=1 gli_lane=-75
+Step 24
+  color=1 phase=1 gli_lane=-61
+Step 25
+  color=1 phase=0 gli_lane=-85
+Step 26
+  color=0 phase=1 gli_lane=-80
+Step 27
+  color=1 phase=0 gli_lane=-95
+  color=1 phase=1 gli_lane=-95
+Step 28
+  color=1 phase=0 gli_lane=-111
+  color=1 phase=1 gli_lane=-111
+Step 29
+  color=0 phase=0 gli_lane=-114
+Step 30
+  color=0 phase=1 gli_lane=-116
+Step 31
+  color=0 phase=1 gli_lane=-118
+Step 32
+  color=0 phase=0 gli_lane=-116
+Step 33
+  color=0 phase=1 gli_lane=-130
+Step 34
+  color=1 phase=0 gli_lane=-103
+  color=1 phase=1 gli_lane=-103
+Step 35
+  color=1 phase=0 gli_lane=-107
+Step 36
+  color=0 phase=1 gli_lane=-134
+  color=0 phase=0 gli_lane=-134
+Step 37
+  color=1 phase=1 gli_lane=-135
+  color=1 phase=0 gli_lane=-135
+Step 38
+  color=0 phase=1 gli_lane=-126
+  color=0 phase=0 gli_lane=-126
+Step 39
+  color=0 phase=1 gli_lane=-126
+Step 40
+  color=1 phase=1 gli_lane=-129
+Step 41
+  color=1 phase=1 gli_lane=-141
+Step 42
+  color=0 phase=0 gli_lane=-130
+Step 43
+  color=1 phase=1 gli_lane=-131
+  color=1 phase=0 gli_lane=-131
+Step 44
+  color=0 phase=0 gli_lane=-146
+  color=0 phase=1 gli_lane=-146
+Step 45
+  color=0 phase=0 gli_lane=-136
+  color=0 phase=1 gli_lane=-136
+  color=0 phase=0 gli_lane=-140
+  color=0 phase=1 gli_lane=-140
+  color=1 phase=0 gli_lane=-137
+  color=1 phase=1 gli_lane=-137
+Step 46
+  color=1 phase=0 gli_lane=-143
+Step 47
+  color=0 phase=0 gli_lane=-158
+Step 48
+  color=0 phase=0 gli_lane=-138
+Step 49
+  color=1 phase=1 gli_lane=-125
+Step 50
+  color=0 phase=1 gli_lane=-126
+  color=0 phase=0 gli_lane=-126
+Step 51
+  color=1 phase=1 gli_lane=-129
+Step 52
+  color=1 phase=0 gli_lane=-129
+Step 53
+  color=0 phase=0 gli_lane=-126
+Step 54
+  color=1 phase=0 gli_lane=-131
+Step 55
+  color=0 phase=1 gli_lane=-138
+  color=0 phase=0 gli_lane=-138
+  color=1 phase=1 gli_lane=-131
+  color=1 phase=0 gli_lane=-131
+Step 56
+  color=1 phase=1 gli_lane=-125
+Step 57
+  color=1 phase=0 gli_lane=-119
+  color=1 phase=1 gli_lane=-119
+  color=0 phase=0 gli_lane=-118
+  color=0 phase=1 gli_lane=-118
+  color=1 phase=0 gli_lane=-117
+  color=1 phase=1 gli_lane=-117
+  color=0 phase=0 gli_lane=-116
+  color=0 phase=1 gli_lane=-116
+  color=1 phase=0 gli_lane=-115
+  color=1 phase=1 gli_lane=-115
+  color=0 phase=0 gli_lane=-114
+  color=0 phase=1 gli_lane=-114
+Step 58
+  color=1 phase=1 gli_lane=-111
+  color=1 phase=0 gli_lane=-111
+Step 59
+  color=1 phase=1 gli_lane=-111
+Step 60
+  color=0 phase=0 gli_lane=-108
+  color=0 phase=1 gli_lane=-108
+  color=1 phase=0 gli_lane=-101
+  color=1 phase=1 gli_lane=-101
+Step 61
+  color=1 phase=1 gli_lane=-121
+Step 62
+  color=0 phase=0 gli_lane=-124
+  color=0 phase=1 gli_lane=-124
+Step 63
+  color=1 phase=0 gli_lane=-113
+  color=1 phase=1 gli_lane=-113
+Step 64
+  color=0 phase=1 gli_lane=-122
+  color=0 phase=0 gli_lane=-122
+Step 65
+  color=0 phase=1 gli_lane=-124
+  color=0 phase=0 gli_lane=-124
+  color=1 phase=1 gli_lane=-119
+  color=1 phase=0 gli_lane=-119
+Step 66
+  color=0 phase=1 gli_lane=-124
+Step 67
+  color=1 phase=0 gli_lane=-121
+Step 68
+  color=0 phase=1 gli_lane=-120
+Step 69
+  color=0 phase=0 gli_lane=-114
+Step 70
+  color=1 phase=1 gli_lane=-127
+Step 71
+  color=0 phase=1 gli_lane=-128
+Step 72
+  color=0 phase=1 gli_lane=-104
+Step 73
+  color=1 phase=0 gli_lane=-135
+  color=1 phase=1 gli_lane=-135
+Step 74
+  color=0 phase=0 gli_lane=-124
+  color=0 phase=1 gli_lane=-124
+Step 75
+  color=0 phase=0 gli_lane=-116
+  color=0 phase=1 gli_lane=-116
+Step 76
+  color=1 phase=0 gli_lane=-133
+Step 77
+  color=1 phase=0 gli_lane=-127
+Step 78
+  color=1 phase=1 gli_lane=-141
+Step 79
+  color=1 phase=1 gli_lane=-127
+Step 80
+  color=1 phase=1 gli_lane=-135
+  color=1 phase=0 gli_lane=-135
+Step 81
+  color=1 phase=1 gli_lane=-131
+Step 82
+  color=0 phase=1 gli_lane=-128
+Step 83
+  color=0 phase=1 gli_lane=-136
+Step 84
+  color=0 phase=0 gli_lane=-146
+  color=0 phase=1 gli_lane=-146
+Step 85
+  color=0 phase=0 gli_lane=-158
+Step 86
+  color=0 phase=0 gli_lane=-162
+Step 87
+  color=1 phase=0 gli_lane=-147
+Step 88
+  color=0 phase=1 gli_lane=-146
+  color=0 phase=0 gli_lane=-146
+Step 89
+  color=1 phase=0 gli_lane=-149
+Step 90
+  color=1 phase=1 gli_lane=-153
+Step 91
+  color=0 phase=0 gli_lane=-148
+Step 92
+  color=0 phase=0 gli_lane=-148
+Step 93
+  color=0 phase=0 gli_lane=-126
+  color=0 phase=1 gli_lane=-126
+Step 94
+  color=0 phase=0 gli_lane=-114
+Step 95
+  color=0 phase=1 gli_lane=-136
+  color=0 phase=0 gli_lane=-136
+Step 96
+  color=1 phase=1 gli_lane=-135
+Step 97
+  color=1 phase=1 gli_lane=-149
+Step 98
+  color=1 phase=1 gli_lane=-147
+  color=1 phase=0 gli_lane=-147
+Step 99
+  color=0 phase=0 gli_lane=-142
+Step 100
+  color=0 phase=0 gli_lane=-166
+Step 101
+  color=0 phase=1 gli_lane=-124
+  color=0 phase=0 gli_lane=-124
+Step 102
+  color=1 phase=1 gli_lane=-129
+Step 103
+  color=0 phase=0 gli_lane=-114
+Step 104
+  color=0 phase=1 gli_lane=-112
+  color=0 phase=0 gli_lane=-112
+Step 105
+  color=0 phase=1 gli_lane=-104
+  color=0 phase=0 gli_lane=-104
+  color=1 phase=1 gli_lane=-107
+  color=1 phase=0 gli_lane=-107
+  color=0 phase=1 gli_lane=-106
+  color=0 phase=0 gli_lane=-106
+  color=1 phase=1 gli_lane=-105
+  color=1 phase=0 gli_lane=-105
+Step 106
+  color=0 phase=1 gli_lane=-98
+  color=0 phase=0 gli_lane=-98
+Step 107
+  color=1 phase=1 gli_lane=-103
+Step 108
+  color=0 phase=1 gli_lane=-92
+  color=0 phase=0 gli_lane=-92
+  color=0 phase=1 gli_lane=-84
+  color=0 phase=0 gli_lane=-84
+Step 109
+  color=0 phase=0 gli_lane=-88
+Step 110
+  color=0 phase=1 gli_lane=-80
+  color=0 phase=0 gli_lane=-80
+Step 111
+  color=1 phase=1 gli_lane=-89
+  color=1 phase=0 gli_lane=-89
+Step 112
+  color=1 phase=1 gli_lane=-79
+  color=1 phase=0 gli_lane=-79
+  color=0 phase=1 gli_lane=-84
+  color=0 phase=0 gli_lane=-84
+  color=1 phase=1 gli_lane=-83
+  color=1 phase=0 gli_lane=-83
+  color=0 phase=1 gli_lane=-82
+  color=0 phase=0 gli_lane=-82
+  color=1 phase=1 gli_lane=-81
+  color=1 phase=0 gli_lane=-81
+  color=0 phase=1 gli_lane=-80
+  color=0 phase=0 gli_lane=-80
+Step 113
+  color=1 phase=1 gli_lane=-55
+  color=1 phase=0 gli_lane=-55
+Step 114
+  color=1 phase=1 gli_lane=-53
+  color=1 phase=0 gli_lane=-53
+  color=0 phase=1 gli_lane=-58
+  color=0 phase=0 gli_lane=-58
+Step 115
+  color=0 phase=1 gli_lane=-58
+Step 116
+  color=1 phase=1 gli_lane=-65
+Step 117
+  color=0 phase=1 gli_lane=-54
+Step 118
+  color=0 phase=0 gli_lane=-26
+Step 119
+  color=1 phase=0 gli_lane=-27
+Step 120
+  color=1 phase=1 gli_lane=-25
+  color=1 phase=0 gli_lane=-25
+Step 121
+  color=0 phase=1 gli_lane=-26
+Step 122
+  color=0 phase=1 gli_lane=-26
+Step 123
+  color=1 phase=0 gli_lane=-19
+Step 124
+  color=0 phase=0 gli_lane=-22
+  color=0 phase=1 gli_lane=-22
+Step 125
+  color=1 phase=1 gli_lane=-27
+  color=1 phase=0 gli_lane=-27
+Step 126
+  color=1 phase=1 gli_lane=-37
+  color=1 phase=0 gli_lane=-37
+Step 127
+  color=0 phase=1 gli_lane=-36
+Step 128
+  color=0 phase=0 gli_lane=-48
+Step 129
+  color=1 phase=0 gli_lane=-39
+Step 130
+  color=0 phase=1 gli_lane=-30
+Step 131
+  color=1 phase=1 gli_lane=-45
+  color=1 phase=0 gli_lane=-45
+  color=0 phase=1 gli_lane=-38
+  color=0 phase=0 gli_lane=-38
+Step 132
+  color=1 phase=0 gli_lane=-47
+  color=1 phase=1 gli_lane=-47
+Step 133
+  color=0 phase=0 gli_lane=-44
+Step 134
+  color=1 phase=1 gli_lane=-57
+  color=1 phase=0 gli_lane=-57
+  color=0 phase=1 gli_lane=-56
+  color=0 phase=0 gli_lane=-56
+  color=1 phase=1 gli_lane=-55
+  color=1 phase=0 gli_lane=-55
+  color=0 phase=1 gli_lane=-54
+  color=0 phase=0 gli_lane=-54
+  color=1 phase=1 gli_lane=-53
+  color=1 phase=0 gli_lane=-53
+Step 135
+  color=0 phase=1 gli_lane=-46
+Step 136
+  color=1 phase=1 gli_lane=-43
+  color=1 phase=0 gli_lane=-43
+Step 137
+  color=0 phase=1 gli_lane=-44
+Step 138
+  color=1 phase=1 gli_lane=-43
+Step 139
+  color=0 phase=0 gli_lane=-44
+Step 140
+  color=0 phase=0 gli_lane=-46
+Step 141
+  color=1 phase=1 gli_lane=-41
+Step 142
+  color=0 phase=1 gli_lane=-38
+Step 143
+  color=1 phase=0 gli_lane=-57
+Step 144
+  color=0 phase=1 gli_lane=-64
+Step 145
+  color=1 phase=0 gli_lane=-61
+Step 146
+  color=1 phase=0 gli_lane=-59
+Step 147
+  color=0 phase=1 gli_lane=-60
+  color=0 phase=0 gli_lane=-60
+Step 148
+  color=0 phase=1 gli_lane=-50
+  color=0 phase=0 gli_lane=-50
+  color=0 phase=1 gli_lane=-54
+  color=0 phase=0 gli_lane=-54
+  color=1 phase=1 gli_lane=-51
+  color=1 phase=0 gli_lane=-51
+Step 149
+  color=1 phase=1 gli_lane=-57
+Step 150
+  color=0 phase=1 gli_lane=-70
+Step 151
+  color=1 phase=1 gli_lane=-59
+  color=1 phase=0 gli_lane=-59
+Step 152
+  color=0 phase=1 gli_lane=-62
+Step 153
+  color=0 phase=0 gli_lane=-62
+Step 154
+  color=0 phase=1 gli_lane=-24
+Step 155
+  color=1 phase=1 gli_lane=-19
+Step 156
+  color=0 phase=0 gli_lane=-24
+Step 157
+  color=1 phase=1 gli_lane=-19
+Step 158
+  color=0 phase=1 gli_lane=-8
+Step 159
+  color=0 phase=1 gli_lane=-10
+Step 160
+  color=0 phase=1 gli_lane=-12
+Step 161
+  color=0 phase=1 gli_lane=-8
+Step 162
+  color=0 phase=0 gli_lane=-16
+Step 163
+  color=1 phase=1 gli_lane=-21
+  color=1 phase=0 gli_lane=-21
+Step 164
+  color=1 phase=1 gli_lane=-47
+Step 165
+  color=0 phase=1 gli_lane=-48
+  color=0 phase=0 gli_lane=-48
+  color=1 phase=1 gli_lane=-47
+  color=1 phase=0 gli_lane=-47
+Step 166
+  color=1 phase=1 gli_lane=-49
+  color=1 phase=0 gli_lane=-49
+Step 167
+  color=1 phase=1 gli_lane=-47
+  color=1 phase=0 gli_lane=-47
+Step 168
+  color=0 phase=1 gli_lane=-66
+  color=0 phase=0 gli_lane=-66
+Step 169
+  color=0 phase=1 gli_lane=-66
+Step 170
+  color=0 phase=1 gli_lane=-68
+Step 171
+  color=1 phase=0 gli_lane=-71
+Step 172
+  color=0 phase=1 gli_lane=-70
+Step 173
+  color=0 phase=0 gli_lane=-68
+Step 174
+  color=0 phase=1 gli_lane=-66
+Step 175
+  color=1 phase=0 gli_lane=-61
+Step 176
+  color=1 phase=1 gli_lane=-71
+Step 177
+  color=0 phase=0 gli_lane=-66
+  color=0 phase=1 gli_lane=-66
+Step 178
+  color=1 phase=1 gli_lane=-57
+  color=1 phase=0 gli_lane=-57
+Step 179
+  color=1 phase=1 gli_lane=-61
+Step 180
+  color=0 phase=0 gli_lane=-48
+  color=0 phase=1 gli_lane=-48
+  color=0 phase=0 gli_lane=-52
+  color=0 phase=1 gli_lane=-52
+  color=1 phase=0 gli_lane=-51
+  color=1 phase=1 gli_lane=-51
+  color=0 phase=0 gli_lane=-50
+  color=0 phase=1 gli_lane=-50
+  color=1 phase=0 gli_lane=-49
+  color=1 phase=1 gli_lane=-49
+Step 181
+  color=0 phase=1 gli_lane=-56
+Step 182
+  color=0 phase=0 gli_lane=-60
+Step 183
+  color=0 phase=1 gli_lane=-72
+  color=0 phase=0 gli_lane=-72
+Step 184
+  color=1 phase=1 gli_lane=-63
+  color=1 phase=0 gli_lane=-63
+Step 185
+  color=0 phase=1 gli_lane=-56
+  color=0 phase=0 gli_lane=-56
+Step 186
+  color=0 phase=1 gli_lane=-54
+  color=0 phase=0 gli_lane=-54
+Step 187
+  color=1 phase=1 gli_lane=-65
+Step 188
+  color=0 phase=1 gli_lane=-46
+Step 189
+  color=0 phase=0 gli_lane=-60
+Step 190
+  color=0 phase=1 gli_lane=-64
+Step 191
+  color=0 phase=1 gli_lane=-94
+  color=0 phase=0 gli_lane=-94
+Step 192
+  color=0 phase=1 gli_lane=-94
+  color=0 phase=0 gli_lane=-94
+Step 193
+  color=0 phase=1 gli_lane=-98
+Step 194
+  color=0 phase=1 gli_lane=-98
+Step 195
+  color=1 phase=1 gli_lane=-83
+  color=1 phase=0 gli_lane=-83
+Step 196
+  color=1 phase=1 gli_lane=-89
+  color=1 phase=0 gli_lane=-89
+  color=1 phase=1 gli_lane=-93
+  color=1 phase=0 gli_lane=-93
+  color=0 phase=1 gli_lane=-92
+  color=0 phase=0 gli_lane=-92
+Step 197
+  color=0 phase=0 gli_lane=-88
+  color=0 phase=1 gli_lane=-88
+Step 198
+  color=1 phase=1 gli_lane=-117
+  color=1 phase=0 gli_lane=-117
+  color=0 phase=1 gli_lane=-116
+  color=0 phase=0 gli_lane=-116
+  color=1 phase=1 gli_lane=-113
+  color=1 phase=0 gli_lane=-113
+Step 199
+  color=1 phase=1 gli_lane=-121
+  color=1 phase=0 gli_lane=-121
+Step 200
+  color=0 phase=1 gli_lane=-124
+  color=0 phase=0 gli_lane=-124
+  color=1 phase=1 gli_lane=-119
+  color=1 phase=0 gli_lane=-119
+Step 201
+  color=0 phase=1 gli_lane=-132
+  color=0 phase=0 gli_lane=-132
+  color=0 phase=1 gli_lane=-142
+  color=0 phase=0 gli_lane=-142
+  color=1 phase=1 gli_lane=-139
+  color=1 phase=0 gli_lane=-139
+Step 202
+  color=1 phase=1 gli_lane=-131
+  color=1 phase=0 gli_lane=-131
+Step 203
+  color=1 phase=1 gli_lane=-121
+  color=1 phase=0 gli_lane=-121
+  color=0 phase=1 gli_lane=-118
+  color=0 phase=0 gli_lane=-118
+Step 204
+  color=1 phase=1 gli_lane=-121
+Step 205
+  color=0 phase=0 gli_lane=-124
+  color=0 phase=1 gli_lane=-124
+Step 206
+  color=0 phase=0 gli_lane=-128
+Step 207
+  color=0 phase=0 gli_lane=-124
+Step 208
+  color=1 phase=0 gli_lane=-119
+Step 209
+  color=0 phase=1 gli_lane=-124
+Step 210
+  color=0 phase=1 gli_lane=-108
+Step 211
+  color=0 phase=1 gli_lane=-104
+Step 212
+  color=1 phase=0 gli_lane=-75
+Step 213
+  color=0 phase=1 gli_lane=-70
+Step 214
+  color=0 phase=1 gli_lane=-70
+Step 215
+  color=0 phase=1 gli_lane=-44
+  color=0 phase=0 gli_lane=-44
+Step 216
+  color=1 phase=1 gli_lane=-41
+Step 217
+  color=1 phase=0 gli_lane=-33
+Step 218
+  color=0 phase=1 gli_lane=-42
+Step 219
+  color=1 phase=1 gli_lane=-47
+Step 220
+  color=0 phase=1 gli_lane=-40
+  color=0 phase=0 gli_lane=-40
+Step 221
+  color=0 phase=1 gli_lane=-40
+  color=0 phase=0 gli_lane=-40
+Step 222
+  color=0 phase=1 gli_lane=-44
+Step 223
+  color=1 phase=0 gli_lane=-37
+Step 224
+  color=1 phase=0 gli_lane=-33
+Step 225
+  color=1 phase=1 gli_lane=-37
+Step 226
+  color=1 phase=1 gli_lane=-49
+  color=1 phase=0 gli_lane=-49
+Step 227
+  color=0 phase=1 gli_lane=-44
+Step 228
+  color=0 phase=1 gli_lane=-26
+Step 229
+  color=1 phase=0 gli_lane=-11
+Step 230
+  color=1 phase=1 gli_lane=3
+  color=1 phase=0 gli_lane=3
+Step 231
+  color=1 phase=1 gli_lane=13
+  color=1 phase=0 gli_lane=13
+Step 232
+  color=0 phase=1 gli_lane=0
+  color=0 phase=0 gli_lane=0
+Step 233
+  color=1 phase=1 gli_lane=-19
+  color=1 phase=0 gli_lane=-19
+  color=0 phase=1 gli_lane=-18
+  color=0 phase=0 gli_lane=-18
+  color=1 phase=1 gli_lane=-17
+  color=1 phase=0 gli_lane=-17
+  color=0 phase=1 gli_lane=-16
+  color=0 phase=0 gli_lane=-16
+  color=1 phase=1 gli_lane=-15
+  color=1 phase=0 gli_lane=-15
+  color=0 phase=1 gli_lane=-14
+  color=0 phase=0 gli_lane=-14
+gliders = 641
+duration = 103415
+[23, 102, 90, 200, 201, 231, 201, 271, 102, 90, 208, 201, 207, 97, 99, 138, 162, 105, 233, 94, 212, 96, 172, 159, 122, 95, 160, 102, 90, 184, 201, 303, 201, 255, 102, 90, 224, 201, 223, 201, 335, 201, 183, 97, 99, 138, 266, 102, 90, 128, 201, 215, 201, 303, 201, 255, 102, 90, 224, 201, 223, 201, 335, 201, 183, 97, 99, 138, 266, 102, 90, 128, 201, 215, 201, 239, 105, 233, 142, 102, 90, 160, 102, 90, 168, 105, 233, 94, 102, 90, 296, 201, 175, 159, 122, 95, 93, 91, 102, 90, 184, 201, 295, 102, 90, 168, 102, 90, 176, 201, 231, 201, 199, 212, 96, 292, 201, 199, 102, 90, 224, 201, 167, 159, 122, 95, 104, 105, 233, 126, 212, 96, 348, 201, 255, 102, 90, 176, 201, 191, 159, 122, 95, 176, 105, 233, 150, 97, 99, 138, 266, 201, 303, 201, 303, 201, 311, 201, 279, 201, 319, 201, 199, 201, 247, 102, 90, 232, 201, 223, 102, 90, 200, 201, 239, 102, 90, 112, 159, 122, 95, 176, 102, 90, 184, 105, 233, 118, 201, 255, 102, 90, 264, 102, 90, 93, 91, 201, 303, 102, 90, 200, 102, 90, 120, 97, 99, 138, 202, 159, 122, 95, 136, 201, 335, 201, 247, 201, 295, 201, 271, 102, 90, 136, 102, 90, 128, 102, 90, 112, 105, 233, 126, 105, 233, 142, 159, 122, 95, 176, 102, 90, 100, 136, 143, 113, 148, 201, 175, 212, 96, 172, 212, 96, 364, 102, 90, 112, 212, 96, 188, 102, 90, 192, 201, 223, 201, 287, 201, 175, 212, 96, 172, 105, 233, 318, 102, 90, 168, 201, 215, 212, 96, 284, 102, 90, 208, 201, 295, 102, 90, 168, 201, 303, 102, 90, 176, 105, 233, 182, 102, 90, 152, 201, 303, 201, 391, 201, 287, 201, 239, 102, 90, 160, 201, 303, 102, 90, 176, 212, 96, 204, 159, 122, 95, 200, 201, 255, 102, 90, 168, 102, 90, 128, 159, 122, 95, 160, 102, 90, 168, 201, 239, 201, 263, 102, 90, 112, 105, 233, 118, 159, 122, 95, 208, 102, 90, 128, 201, 271, 201, 167, 212, 96, 244, 201, 303, 102, 90, 200, 201, 255, 102, 90, 192, 201, 247, 105, 233, 134, 105, 233, 190, 201, 271, 102, 90, 112, 97, 99, 138, 218, 102, 90, 112, 159, 122, 95, 112, 159, 122, 95, 168, 102, 90, 224, 201, 255, 201, 207, 102, 90, 232, 201, 247, 102, 90, 160, 105, 233, 302, 102, 90, 208, 201, 231, 105, 233, 190, 201, 303, 102, 90, 160, 102, 90, 160, 102, 90, 184, 102, 90, 128, 105, 233, 150, 201, 175, 201, 279, 201, 271, 201, 287, 201, 183, 102, 90, 168, 102, 90, 160, 102, 90, 100, 136, 143, 113, 148, 102, 90, 168, 105, 233, 158, 102, 90, 120, 159, 122, 95, 152, 201, 279, 102, 90, 224, 201, 263, 201, 319, 201, 239, 102, 90, 144, 105, 233, 102, 102, 90, 224, 201, 287, 102, 90, 176, 102, 90, 144, 201, 335, 102, 90, 104, 105, 233, 134, 102, 90, 95, 193, 102, 90, 168, 102, 90, 152, 102, 90, 168, 102, 90, 248, 201, 239, 201, 279, 102, 90, 93, 99, 201, 263, 201, 287, 201, 199, 201, 311, 201, 319, 201, 279, 201, 247, 102, 90, 144, 105, 233, 158, 105, 233, 102, 159, 122, 95, 152, 102, 90, 232, 102, 90, 184, 102, 90, 108, 164, 182, 133, 197, 102, 90, 168, 102, 90, 272, 102, 90, 200, 201, 223, 159, 122, 95, 136, 102, 90, 168, 201, 287, 102, 90, 168, 102, 90, 152, 102, 90, 128, 159, 122, 95, 120, 159, 122, 95, 176, 201, 231, 201, 279, 102, 90, 240, 102, 90, 160, 159, 122, 95, 248, 201, 319, 201, 207, 102, 90, 112, 201]
+3, 102, 90, swim 3, (90), wait 104, 3, 201, swim 4, (167), wait 64, 3, 201, swim 4, (167), wait 104, 3, 102, 90, swim 3, (90), wait 112, 3, 201, swim 4, (167), wait 40, 3, 97, 99, 138, swim 5, (146), wait 16, 3, 105, 233, swim 4, (90), 3, 212, 96, swim 4, (104), wait 64, 3, 159, 122, 95, swim 4, (90), wait 64, 3, 102, 90, swim 3, (90), wait 88, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 128, 3, 201, swim 4, (167), wait 56, 3, 201, swim 4, (167), wait 168, 3, 201, swim 4, (167), wait 16, 3, 97, 99, 138, swim 5, (146), wait 120, 3, 102, 90, swim 3, (90), wait 32, 3, 201, swim 4, (167), wait 48, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 128, 3, 201, swim 4, (167), wait 56, 3, 201, swim 4, (167), wait 168, 3, 201, swim 4, (167), wait 16, 3, 97, 99, 138, swim 5, (146), wait 120, 3, 102, 90, swim 3, (90), wait 32, 3, 201, swim 4, (167), wait 48, 3, 201, swim 4, (167), wait 72, 3, 105, 233, swim 4, (90), wait 48, 3, 102, 90, swim 3, (90), wait 64, 3, 102, 90, swim 3, (90), wait 72, 3, 105, 233, swim 4, (90), 3, 102, 90, swim 3, (90), wait 200, 3, 201, swim 4, (167), wait 8, 3, 159, 122, 95, swim 4, (90), 0, swim 1, (90), 3, 102, 90, swim 3, (90), wait 88, 3, 201, swim 4, (167), wait 128, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 80, 3, 201, swim 4, (167), wait 64, 3, 201, swim 4, (167), wait 32, 3, 212, 96, swim 4, (104), wait 184, 3, 201, swim 4, (167), wait 32, 3, 102, 90, swim 3, (90), wait 128, 3, 201, swim 4, (167), 3, 159, 122, 95, swim 4, (90), wait 8, 3, 105, 233, swim 4, (90), wait 32, 3, 212, 96, swim 4, (104), wait 240, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 80, 3, 201, swim 4, (167), wait 24, 3, 159, 122, 95, swim 4, (90), wait 80, 3, 105, 233, swim 4, (90), wait 56, 3, 97, 99, 138, swim 5, (146), wait 120, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 144, 3, 201, swim 4, (167), wait 112, 3, 201, swim 4, (167), wait 152, 3, 201, swim 4, (167), wait 32, 3, 201, swim 4, (167), wait 80, 3, 102, 90, swim 3, (90), wait 136, 3, 201, swim 4, (167), wait 56, 3, 102, 90, swim 3, (90), wait 104, 3, 201, swim 4, (167), wait 72, 3, 102, 90, swim 3, (90), wait 16, 3, 159, 122, 95, swim 4, (90), wait 80, 3, 102, 90, swim 3, (90), wait 88, 3, 105, 233, swim 4, (90), wait 24, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 168, 3, 102, 90, swim 3, (90), 0, swim 1, (90), 3, 201, swim 4, (167), wait 136, 3, 102, 90, swim 3, (90), wait 104, 3, 102, 90, swim 3, (90), wait 24, 3, 97, 99, 138, swim 5, (146), wait 56, 3, 159, 122, 95, swim 4, (90), wait 40, 3, 201, swim 4, (167), wait 168, 3, 201, swim 4, (167), wait 80, 3, 201, swim 4, (167), wait 128, 3, 201, swim 4, (167), wait 104, 3, 102, 90, swim 3, (90), wait 40, 3, 102, 90, swim 3, (90), wait 32, 3, 102, 90, swim 3, (90), wait 16, 3, 105, 233, swim 4, (90), wait 32, 3, 105, 233, swim 4, (90), wait 48, 3, 159, 122, 95, swim 4, (90), wait 80, 3, 102, 90, swim 3, (90), wait 8, 7, 136, 143, 113, swim 4, (90), wait 56, 3, 201, swim 4, (167), wait 8, 3, 212, 96, swim 4, (104), wait 64, 3, 212, 96, swim 4, (104), wait 256, 3, 102, 90, swim 3, (90), wait 16, 3, 212, 96, swim 4, (104), wait 80, 3, 102, 90, swim 3, (90), wait 96, 3, 201, swim 4, (167), wait 56, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 8, 3, 212, 96, swim 4, (104), wait 64, 3, 105, 233, swim 4, (90), wait 224, 3, 102, 90, swim 3, (90), wait 72, 3, 201, swim 4, (167), wait 48, 3, 212, 96, swim 4, (104), wait 176, 3, 102, 90, swim 3, (90), wait 112, 3, 201, swim 4, (167), wait 128, 3, 102, 90, swim 3, (90), wait 72, 3, 201, swim 4, (167), wait 136, 3, 102, 90, swim 3, (90), wait 80, 3, 105, 233, swim 4, (90), wait 88, 3, 102, 90, swim 3, (90), wait 56, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 224, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 72, 3, 102, 90, swim 3, (90), wait 64, 3, 201, swim 4, (167), wait 136, 3, 102, 90, swim 3, (90), wait 80, 3, 212, 96, swim 4, (104), wait 96, 3, 159, 122, 95, swim 4, (90), wait 104, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 32, 3, 159, 122, 95, swim 4, (90), wait 64, 3, 102, 90, swim 3, (90), wait 72, 3, 201, swim 4, (167), wait 72, 3, 201, swim 4, (167), wait 96, 3, 102, 90, swim 3, (90), wait 16, 3, 105, 233, swim 4, (90), wait 24, 3, 159, 122, 95, swim 4, (90), wait 112, 3, 102, 90, swim 3, (90), wait 32, 3, 201, swim 4, (167), wait 104, 3, 201, swim 4, (167), 3, 212, 96, swim 4, (104), wait 136, 3, 201, swim 4, (167), wait 136, 3, 102, 90, swim 3, (90), wait 104, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 96, 3, 201, swim 4, (167), wait 80, 3, 105, 233, swim 4, (90), wait 40, 3, 105, 233, swim 4, (90), wait 96, 3, 201, swim 4, (167), wait 104, 3, 102, 90, swim 3, (90), wait 16, 3, 97, 99, 138, swim 5, (146), wait 72, 3, 102, 90, swim 3, (90), wait 16, 3, 159, 122, 95, swim 4, (90), wait 16, 3, 159, 122, 95, swim 4, (90), wait 72, 3, 102, 90, swim 3, (90), wait 128, 3, 201, swim 4, (167), wait 88, 3, 201, swim 4, (167), wait 40, 3, 102, 90, swim 3, (90), wait 136, 3, 201, swim 4, (167), wait 80, 3, 102, 90, swim 3, (90), wait 64, 3, 105, 233, swim 4, (90), wait 208, 3, 102, 90, swim 3, (90), wait 112, 3, 201, swim 4, (167), wait 64, 3, 105, 233, swim 4, (90), wait 96, 3, 201, swim 4, (167), wait 136, 3, 102, 90, swim 3, (90), wait 64, 3, 102, 90, swim 3, (90), wait 64, 3, 102, 90, swim 3, (90), wait 88, 3, 102, 90, swim 3, (90), wait 32, 3, 105, 233, swim 4, (90), wait 56, 3, 201, swim 4, (167), wait 8, 3, 201, swim 4, (167), wait 112, 3, 201, swim 4, (167), wait 104, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 16, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 64, 3, 102, 90, swim 3, (90), wait 8, 7, 136, 143, 113, swim 4, (90), wait 56, 3, 102, 90, swim 3, (90), wait 72, 3, 105, 233, swim 4, (90), wait 64, 3, 102, 90, swim 3, (90), wait 24, 3, 159, 122, 95, swim 4, (90), wait 56, 3, 201, swim 4, (167), wait 112, 3, 102, 90, swim 3, (90), wait 128, 3, 201, swim 4, (167), wait 96, 3, 201, swim 4, (167), wait 152, 3, 201, swim 4, (167), wait 72, 3, 102, 90, swim 3, (90), wait 48, 3, 105, 233, swim 4, (90), wait 8, 3, 102, 90, swim 3, (90), wait 128, 3, 201, swim 4, (167), wait 120, 3, 102, 90, swim 3, (90), wait 80, 3, 102, 90, swim 3, (90), wait 48, 3, 201, swim 4, (167), wait 168, 3, 102, 90, swim 3, (90), wait 8, 3, 105, 233, swim 4, (90), wait 40, 3, 102, 90, swim 3, (90), 2, swim 2, (90), wait 96, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 56, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 152, 3, 201, swim 4, (167), wait 72, 3, 201, swim 4, (167), wait 112, 3, 102, 90, swim 3, (90), 0, swim 1, (90), wait 8, 3, 201, swim 4, (167), wait 96, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 32, 3, 201, swim 4, (167), wait 144, 3, 201, swim 4, (167), wait 152, 3, 201, swim 4, (167), wait 112, 3, 201, swim 4, (167), wait 80, 3, 102, 90, swim 3, (90), wait 48, 3, 105, 233, swim 4, (90), wait 64, 3, 105, 233, swim 4, (90), wait 8, 3, 159, 122, 95, swim 4, (90), wait 56, 3, 102, 90, swim 3, (90), wait 136, 3, 102, 90, swim 3, (90), wait 88, 3, 102, 90, swim 3, (90), wait 16, 7, 164, 182, 133, swim 4, (90), wait 104, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 176, 3, 102, 90, swim 3, (90), wait 104, 3, 201, swim 4, (167), wait 56, 3, 159, 122, 95, swim 4, (90), wait 40, 3, 102, 90, swim 3, (90), wait 72, 3, 201, swim 4, (167), wait 120, 3, 102, 90, swim 3, (90), wait 72, 3, 102, 90, swim 3, (90), wait 56, 3, 102, 90, swim 3, (90), wait 32, 3, 159, 122, 95, swim 4, (90), wait 24, 3, 159, 122, 95, swim 4, (90), wait 80, 3, 201, swim 4, (167), wait 64, 3, 201, swim 4, (167), wait 112, 3, 102, 90, swim 3, (90), wait 144, 3, 102, 90, swim 3, (90), wait 64, 3, 159, 122, 95, swim 4, (90), wait 152, 3, 201, swim 4, (167), wait 152, 3, 201, swim 4, (167), wait 40, 3, 102, 90, swim 3, (90), wait 16, 3, 201, swim 4, (167)
+#######################################################
+let g5g(d-10) = 3, 201, swim 4, (167) in
+let g6c(d-10) = 3, 97, 99, 138, swim 5, (146) in
+let g6e(d12) = 3, 159, 122, 95, swim 4, (90) in
+let g6q(d10) = 7, 136, 143, 113, swim 4, (90) in
+let g6s(d40) = 7, 164, 182, 133, swim 4, (90) in
+let g7h(d-5) = 3, 102, 90, swim 3, (90) in
+let g8i(d21) = 3, 212, 96, swim 4, (104) in
+let g8o(d-3) = 3, 105, 233, swim 4, (90) in
+g7h(d0),    g5g(d3),    g5g(d-9),   g7h(d-6),   g5g(d-1),   g6c(d-19),  g8o(d-38),  g8i(d-26),  g6e(d-35),  g7h(d-38),  
+g5g(d-39),  g5g(d-33),  g7h(d-34),  g5g(d-25),  g5g(d-39),  g5g(d-25),  g6c(d-49),  g7h(d-44),  g5g(d-59),  g5g(d-75),  
+g5g(d-69),  g7h(d-70),  g5g(d-61),  g5g(d-75),  g5g(d-61),  g6c(d-85),  g7h(d-80),  g5g(d-95),  g5g(d-111), g8o(d-114), 
+g7h(d-116), g7h(d-118), g8o(d-116), g7h(d-130), g5g(d-103), g6e(d-107), g7h(d-134), g5g(d-135), g7h(d-126), g7h(d-126), 
+g5g(d-129), g5g(d-141), g8i(d-130), g5g(d-131), g7h(d-146), g5g(d-137), g6e(d-143), g8o(d-158), g8i(d-138), g5g(d-125), 
+g7h(d-126), g5g(d-129), g6e(d-129), g8o(d-126), g6c(d-131), g5g(d-131), g5g(d-125), g5g(d-119), g5g(d-111), g5g(d-111), 
+g5g(d-101), g5g(d-121), g7h(d-124), g5g(d-113), g7h(d-122), g5g(d-119), g7h(d-124), g6e(d-121), g7h(d-120), g8o(d-114), 
+g5g(d-127), g7h(d-128), g7h(d-104), g5g(d-135), g7h(d-124), g7h(d-116), g6c(d-133), g6e(d-127), g5g(d-141), g5g(d-127), 
+g5g(d-135), g5g(d-131), g7h(d-128), g7h(d-136), g7h(d-146), g8o(d-158), g8o(d-162), g6e(d-147), g7h(d-146), g6q(d-149), 
+g5g(d-153), g8i(d-148), g8i(d-148), g7h(d-126), g8i(d-114), g7h(d-136), g5g(d-135), g5g(d-149), g5g(d-147), g8i(d-142), 
+g8o(d-166), g7h(d-124), g5g(d-129), g8i(d-114), g7h(d-112), g5g(d-107), g7h(d-98),  g5g(d-103), g7h(d-92),  g8o(d-88),  
+g7h(d-80),  g5g(d-89),  g5g(d-83),  g5g(d-55),  g5g(d-53),  g7h(d-58),  g5g(d-65),  g7h(d-54),  g8i(d-26),  g6e(d-27),  
+g5g(d-25),  g7h(d-26),  g7h(d-26),  g6e(d-19),  g7h(d-22),  g5g(d-27),  g5g(d-37),  g7h(d-36),  g8o(d-48),  g6e(d-39),  
+g7h(d-30),  g5g(d-45),  g5g(d-47),  g8i(d-44),  g5g(d-57),  g7h(d-46),  g5g(d-43),  g7h(d-44),  g5g(d-43),  g8o(d-44),  
+g8o(d-46),  g5g(d-41),  g7h(d-38),  g6c(d-57),  g7h(d-64),  g6e(d-61),  g6e(d-59),  g7h(d-60),  g5g(d-51),  g5g(d-57),  
+g7h(d-70),  g5g(d-59),  g7h(d-62),  g8o(d-62),  g7h(d-24),  g5g(d-19),  g8o(d-24),  g5g(d-19),  g7h(d-8),   g7h(d-10),  
+g7h(d-12),  g7h(d-8),   g8o(d-16),  g5g(d-21),  g5g(d-47),  g5g(d-47),  g5g(d-49),  g5g(d-47),  g7h(d-66),  g7h(d-66),  
+g7h(d-68),  g6q(d-71),  g7h(d-70),  g8o(d-68),  g7h(d-66),  g6e(d-61),  g5g(d-71),  g7h(d-66),  g5g(d-57),  g5g(d-61),  
+g5g(d-51),  g7h(d-56),  g8o(d-60),  g7h(d-72),  g5g(d-63),  g7h(d-56),  g7h(d-54),  g5g(d-65),  g7h(d-46),  g8o(d-60),  
+g7h(d-64),  g7h(d-94),  g7h(d-94),  g7h(d-98),  g7h(d-98),  g5g(d-83),  g5g(d-93),  g7h(d-88),  g5g(d-117), g5g(d-121), 
+g5g(d-119), g5g(d-139), g5g(d-131), g5g(d-121), g5g(d-121), g7h(d-124), g8o(d-128), g8o(d-124), g6e(d-119), g7h(d-124), 
+g7h(d-108), g7h(d-104), g6s(d-75),  g7h(d-70),  g7h(d-70),  g7h(d-44),  g5g(d-41),  g6e(d-33),  g7h(d-42),  g5g(d-47),  
+g7h(d-40),  g7h(d-40),  g7h(d-44),  g6e(d-37),  g6e(d-33),  g5g(d-37),  g5g(d-49),  g7h(d-44),  g7h(d-26),  g6e(d-11),  
+g5g(d3),    g5g(d13),   g7h(d0),    g5g(d-19),  

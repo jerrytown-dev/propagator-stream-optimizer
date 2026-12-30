@@ -1,0 +1,102 @@
+Instruction set [1mSSE4.2[0m detected
+Calculating recipe dag, this may take a few seconds...
+Step 0
+  color=1 phase=1 gli_lane=1
+  color=1 phase=0 gli_lane=1
+Step 1
+  color=1 phase=1 gli_lane=3
+  color=1 phase=0 gli_lane=3
+  color=0 phase=1 gli_lane=-2
+  color=0 phase=0 gli_lane=-2
+Step 2
+  color=0 phase=1 gli_lane=-2
+Step 3
+  color=1 phase=1 gli_lane=3
+Step 4
+  color=1 phase=1 gli_lane=7
+Step 5
+  color=1 phase=0 gli_lane=-1
+Step 6
+  color=0 phase=0 gli_lane=-10
+Step 7
+  color=1 phase=1 gli_lane=-13
+Step 8
+  color=1 phase=0 gli_lane=-1
+Step 9
+  color=1 phase=1 gli_lane=-5
+  color=1 phase=0 gli_lane=-5
+Step 10
+  color=1 phase=1 gli_lane=-3
+  color=1 phase=0 gli_lane=-3
+  color=0 phase=1 gli_lane=-8
+  color=0 phase=0 gli_lane=-8
+Step 11
+  color=1 phase=1 gli_lane=-1
+  color=1 phase=0 gli_lane=-1
+Step 12
+  color=0 phase=1 gli_lane=-2
+  color=0 phase=0 gli_lane=-2
+Step 13
+  color=1 phase=1 gli_lane=1
+  color=1 phase=0 gli_lane=1
+Step 14
+  color=1 phase=1 gli_lane=9
+  color=1 phase=0 gli_lane=9
+  color=0 phase=1 gli_lane=10
+  color=0 phase=0 gli_lane=10
+  color=1 phase=1 gli_lane=11
+  color=1 phase=0 gli_lane=11
+  color=0 phase=1 gli_lane=12
+  color=0 phase=0 gli_lane=12
+Step 15
+  color=1 phase=0 gli_lane=15
+  color=1 phase=1 gli_lane=15
+  color=0 phase=0 gli_lane=18
+  color=0 phase=1 gli_lane=18
+  color=1 phase=0 gli_lane=19
+  color=1 phase=1 gli_lane=19
+  color=0 phase=0 gli_lane=22
+  color=0 phase=1 gli_lane=22
+Step 16
+  color=1 phase=1 gli_lane=21
+  color=1 phase=0 gli_lane=21
+Step 17
+  color=1 phase=1 gli_lane=23
+  color=1 phase=0 gli_lane=23
+  color=0 phase=1 gli_lane=18
+  color=0 phase=0 gli_lane=18
+Step 18
+  color=0 phase=1 gli_lane=16
+  color=0 phase=0 gli_lane=16
+Step 19
+  color=1 phase=1 gli_lane=17
+  color=1 phase=0 gli_lane=17
+Step 20
+  color=0 phase=1 gli_lane=14
+  color=0 phase=0 gli_lane=14
+Step 21
+  color=0 phase=1 gli_lane=6
+  color=0 phase=0 gli_lane=6
+  color=1 phase=1 gli_lane=1
+  color=1 phase=0 gli_lane=1
+  color=0 phase=1 gli_lane=2
+  color=0 phase=0 gli_lane=2
+  color=1 phase=1 gli_lane=3
+  color=1 phase=0 gli_lane=3
+  color=0 phase=1 gli_lane=4
+  color=0 phase=0 gli_lane=4
+  color=1 phase=1 gli_lane=5
+  color=1 phase=0 gli_lane=5
+gliders = 53
+duration = 10015
+[47, 201, 287, 201, 239, 102, 90, 208, 201, 295, 201, 171, 136, 143, 113, 100, 105, 233, 158, 201, 239, 159, 122, 95, 176, 201, 287, 201, 287, 201, 255, 102, 90, 200, 201, 311, 201, 303, 201, 303, 201, 287, 201, 231, 102, 90, 192, 201, 247, 102, 90, 136, 201]
+3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 72, 3, 102, 90, swim 3, (90), wait 112, 3, 201, swim 4, (167), wait 128, 3, 201, swim 4, (167), 7, 136, 143, 113, swim 4, (90), wait 8, 3, 105, 233, swim 4, (90), wait 64, 3, 201, swim 4, (167), wait 72, 3, 159, 122, 95, swim 4, (90), wait 80, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 88, 3, 102, 90, swim 3, (90), wait 104, 3, 201, swim 4, (167), wait 144, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 136, 3, 201, swim 4, (167), wait 120, 3, 201, swim 4, (167), wait 64, 3, 102, 90, swim 3, (90), wait 96, 3, 201, swim 4, (167), wait 80, 3, 102, 90, swim 3, (90), wait 40, 3, 201, swim 4, (167)
+#######################################################
+let g5g(d-10) = 3, 201, swim 4, (167) in
+let g6e(d12) = 3, 159, 122, 95, swim 4, (90) in
+let g6q(d10) = 7, 136, 143, 113, swim 4, (90) in
+let g7h(d-5) = 3, 102, 90, swim 3, (90) in
+let g8o(d-3) = 3, 105, 233, swim 4, (90) in
+g5g(d1),   g5g(d3),   g7h(d-2),  g5g(d3),   g5g(d7),   g6q(d-1),  g8o(d-10), g5g(d-13), g6e(d-1),  g5g(d-5),  
+g5g(d-3),  g5g(d-1),  g7h(d-2),  g5g(d1),   g5g(d9),   g5g(d15),  g5g(d21),  g5g(d23),  g7h(d16),  g5g(d17),  
+g7h(d14),  g5g(d1),   
