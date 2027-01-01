@@ -2,6 +2,7 @@
 
 These scripts recompile the glider stream of lumi's propagator (May 8, 2026,
 `data/Replicator-p688176.mc`). The machine, the construction sequence and the loop are unchanged.
+The smaller `patterns/propagator-7991.mc` also changes the construction sequence; see below.
 
 | options of `optimize_salvo.py` | stream gliders | cells at generation 0 | file |
 |---|---|---|---|
@@ -10,7 +11,7 @@ These scripts recompile the glider stream of lumi's propagator (May 8, 2026,
 | `--drop-parent-block` | 1835 | 9486 | |
 | `--model data/salvo_model_far_blocks.json` | 1785 | 9237 | `patterns/propagator-9237.mc` |
 
-Both files in `patterns/` were run for 3 cycles in Golly and in lifelib, with identical results.
+Both files from this table in `patterns/` were run for 3 cycles in Golly and in lifelib, with identical results.
 Every cycle adds an exact copy of the start pattern, 168 cells further on.
 
 With `--drop-parent-block` the salvo no longer rebuilds the start block of the parent. Every child
@@ -20,6 +21,25 @@ leftover block nearby.
 The far-block model also leaves out that rebuild. In addition, two start blocks are placed far away
 by an LWSS + glider collision (16 stream gliders each) instead of being pushed there. The idea comes from
 russellsprouts' `far_blocks.txt`. `cost_report.py` does not list the new steps of this model.
+
+## 7,991 cells
+
+`patterns/propagator-7991.mc` has 7,991 cells at generation 0 and 1,536 stream gliders. It was run for
+3 cycles in Golly and in lifelib, with identical results. Every cycle adds an exact copy of the start
+pattern, 168 cells further on. **The scripts in this repository do not build it**; it is only included
+as a pattern. `verify.py` can check it:
+
+    python verify.py patterns/propagator-7991.mc
+
+Main changes since the 9,237-cell version:
+
+- cheaper start blocks: one comes from an LWSS on the other side, others from splitting a single block
+- parts of the salvo rebuilt or reordered, with debris allowed in places where it does no harm
+- shorter endings for the snarkmaker recipe and the arm construction, which leave debris behind
+- the arm is switched off by a shorter recipe that also places the snarkmaker's start block
+
+The price is more debris next to each copy. A parent is no longer complete after copying: its stream is
+used up and a few of its start objects are missing.
 
 ## Usage
 
