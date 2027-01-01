@@ -63,12 +63,30 @@ Input and output are in `comparison/`.
 
 ## Data and limits
 
-- `data/salvo_model.json` is a finished intermediate result. It holds the usable variants, their
-  timing and the arm units. The scripts that produced it are not part of this
-  repository. The same goes for `data/salvo_model_far_blocks.json`.
+- `data/salvo_model.json` holds the usable variants of every slow glider, their contact and settling
+  times, and the arm units. `search/export_model.py` rebuilds all variants and times from
+  `data/states_*.txt` (see below). It copies the stream, the arm units and the timing constants of
+  the machine from the existing file.
+- `data/salvo_model_far_blocks.json` is a finished intermediate result. The script that produced it is
+  not part of this repository.
 - `data/states_*.txt` hold the salvo's intermediate still lifes (first line: count and offsets; then
   lane, parity, cost, blinker flag, cell count and cells).
 - `search/` has the C search programs. They are research code and not cleaned up.
+
+## Variants and settling times
+
+    python3 search/export_model.py out/salvo_model.json     # about 10 s, needs a C compiler
+
+The result is identical to `data/salvo_model.json`. The script uses these programs:
+
+- `search/salvo_variants.c` tries every lane and both parities for each slow glider, in all blinker
+  phases. It keeps those that lead to the next still life and prints the contact time and the settling time.
+- `search/salvo_shortcuts.c` looks for other sequences of up to 3 gliders that reach a later still
+  life more cheaply. The full search takes about half an hour of CPU time, so its 12 results are
+  listed in `export_model.py`.
+- `search/check_shortcuts.c` re-checks these shortcuts and measures their times.
+
+The order of the slow gliders is fixed. Only the gliders themselves are exchanged.
 
 ## Credits
 
