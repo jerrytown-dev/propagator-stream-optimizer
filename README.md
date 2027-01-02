@@ -2,8 +2,8 @@
 
 These scripts recompile the glider stream of lumi's propagator (May 8, 2026,
 `data/Replicator-p688176.mc`). The machine, the construction sequence and the loop are unchanged.
-The smaller `patterns/propagator-7946.mc` and `patterns/propagator-7991.mc` also change the construction
-sequence; see below.
+The smaller `patterns/propagator-7926.mc`, `patterns/propagator-7946.mc` and `patterns/propagator-7991.mc`
+also change the construction sequence; see below.
 
 | options of `optimize_salvo.py` | stream gliders | cells at generation 0 | file |
 |---|---|---|---|
@@ -23,18 +23,19 @@ The far-block model also leaves out that rebuild. In addition, two start blocks 
 by an LWSS + glider collision (16 stream gliders each) instead of being pushed there. The idea comes from
 russellsprouts' `far_blocks.txt`. `cost_report.py` does not list the new steps of this model.
 
-## 7,946 and 7,991 cells
+## 7,926, 7,946 and 7,991 cells
 
 | file | cells at generation 0 | stream gliders |
 |---|---|---|
+| `patterns/propagator-7926.mc` | 7926 | 1523 |
 | `patterns/propagator-7946.mc` | 7946 | 1527 |
 | `patterns/propagator-7991.mc` | 7991 | 1536 |
 
-Both were run for 3 cycles in Golly and in lifelib, with identical results. Every cycle adds an exact copy
+All three were run for 3 cycles in Golly and in lifelib, with identical results. Every cycle adds an exact copy
 of the start pattern, 168 cells further on. **The scripts in this repository do not build them**; they are
 only included as patterns. `verify.py` can check them:
 
-    python verify.py patterns/propagator-7946.mc
+    python verify.py patterns/propagator-7926.mc
 
 Main changes since the 9,237-cell version:
 
@@ -42,8 +43,8 @@ Main changes since the 9,237-cell version:
 - parts of the salvo rebuilt or reordered, with debris allowed in places where it does no harm
 - shorter endings for the snarkmaker recipe and the arm construction, which leave debris behind
 - the arm is switched off by a shorter recipe that also places the snarkmaker's start block
-- only in the 7,946-cell version: the final pushes and the new start elbow take 60 instead of 69 stream
-  gliders, because the pushes may also leave debris behind
+- only in the two smaller versions: the final pushes and the new start elbow take 56 (7,926 cells) or
+  60 (7,946 cells) instead of 69 stream gliders, because the pushes may also leave debris behind
 
 The price is more debris next to each copy. A parent is no longer complete after copying: its stream is
 used up and a few of its start objects are missing.
